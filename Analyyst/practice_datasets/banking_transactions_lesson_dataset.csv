@@ -1,0 +1,21 @@
+Transaction_ID,Customer_ID,Transaction_Date,Transaction_Type,Amount,Account_Type,Branch,Payment_Method,Transaction_Status
+T001,C001,2026-01-05,Deposit,50000,Savings,Nairobi,Mobile Banking,Successful
+T002,C002,2026-01-06,Withdrawal,15000,Current,Mombasa,Cash,Successful
+T003,C003,2026-01-07,Transfer,25000,Savings,Kisumu,Mobile Banking,Successful
+T004,C001,2026-01-09,Withdrawal,10000,Savings,Nairobi,ATM,Successful
+T005,C004,2026-01-10,Deposit,80000,Current,Nakuru,Cash,Successful
+T006,C005,2026-01-12,Transfer,45000,Savings,Eldoret,Mobile Banking,Pending
+T007,C002,2026-01-15,Deposit,30000,Current,Mombasa,ATM,Successful
+T008,C006,2026-01-17,Withdrawal,5000,Savings,Nairobi,Mobile Banking,Successful
+T009,C003,2026-01-20,Deposit,100000,Savings,Kisumu,Cash,Successful
+T010,C007,2026-01-22,Transfer,20000,Current,Nakuru,Mobile Banking,Failed
+T011,C004,2026-02-02,Withdrawal,12000,Current,Nakuru,ATM,Successful
+T012,C005,2026-02-05,Deposit,60000,Savings,Eldoret,Cash,Successful
+T013,C008,2026-02-08,Transfer,35000,Current,Nairobi,Mobile Banking,Successful
+T014,C001,2026-02-10,Deposit,40000,Savings,Nairobi,ATM,Successful
+T015,C006,2026-02-15,Withdrawal,8000,Savings,Nairobi,Cash,Successful
+T016,C009,2026-02-18,Transfer,75000,Current,Mombasa,Mobile Banking,Successful
+T017,C007,2026-02-20,Deposit,25000,Current,Nakuru,Cash,Successful
+T018,C010,2026-02-25,Withdrawal,18000,Savings,Kisumu,ATM,Successful
+T019,C002,2026-03-03,Transfer,55000,Current,Mombasa,Mobile Banking,Successful
+T020,C008,2026-03-07,Deposit,90000,Current,Nairobi,Cash,Successful

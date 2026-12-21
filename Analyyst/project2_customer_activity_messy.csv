@@ -1,0 +1,640 @@
+Customer_ID,Transaction_Date,Account_Type,Branch,Transaction_Type,Amount_KES,Status,Payment_Method
+C049,2026-05-20,Current,Thika,TRANSFER,272500,Successful,Agent Banking
+C039 ,2026-04-09,Savings,Eldoret,Withdrawal,69500,successful,Cash
+C038 ,2026-05-31,Savings,Kisumu,deposit,28500.00,Successful,Mobile Banking
+C039,2026/05/16,Savings,Eldoret,Transfer,36000,Successful,Mobile Banking
+C019,2026-03-06,Savings,Kisumu,Deposit,12500,Successful,Mobile Banking
+C062,2026-04-14,Savings,Nakuru,Withdrawal,"16,500",SUCCESS,Card
+C074,25/05/2026,savings,Kisumu,Withdrawal,Ksh15500,Success,Mobile Banking
+C015,2026-02-03,SAVINGS,Thika,Deposit,"6,500",Failed,Card
+C068,23-Feb-2026,Savings,Thika,Transfer,"KES 62,000",Successful,ATM
+C049,02-05-2026,Current,Thika,withdrawal ,"48,000",Successful,Mobile banking
+C053,2026-01-03,Savings,Nairobi,Deposit,67500,Successful,Cash
+C020,09-May-2026,Current,Nakuru ,Transfer,Ksh35500,Successful,Mobile Banking
+C54,2026-04-22,Savings,Kisumu,Withdrawal,Ksh27500,Failed,ATM
+C014,2026-01-17,Savings,Nairobi,Deposit,40000,PENDING,Mobile Banking
+c044,23-Jun-2026,Current,Nakuru,Transfer,62500,Success,Mobile Banking
+C067,2026-03-29,Savings,kisumu,withdrawal ,48000,Successful,Agent
+C18,2026-02-07,BUSINESS,Nairobi,Withdrawal,62000.00,Successful,Cash
+C033,2026-05-26,Current,mombasa,Deposit,18500,successful,Mobile Banking
+C039,2026-01-26,savings,eldoret,Withdrawal,14000,Successful,ATM
+C004,05/06/2026,business,Nairobi,TRANSFER,11000.00,successful,ATM
+C064,2026/02/23,Current,Nairobi,Transfer,66500,Successful,CARD
+C075,24-Apr-2026,Savings,Thika,Transfer,29000,Successful,Cash
+C074,23-Mar-2026,Savings,Kisumu,Withdrawal,Ksh6000,Successful,Card
+C043,2026-03-27,Current,Nakuru,Withdraw,6500,SUCCESS,Cash
+C069,2026-04-02,CURRENT,thika,Deposit,20000,Success,ATM
+C-075,2026-01-27,Savings,Thika ,Withdrawal,9000,Pending,Mobile Banking
+,08/03/2026,Current,Eldoret,Transfer,20500.00,Successful,ATM
+C054,2026-02-02,Saving,Kisumu,Transfer,16000.00,Success,Mobile Banking
+C027,2026-06-23,Savings,Mombasa,Withdrawal,54000,failed,Mobile Banking
+C028,2026-02-24,Savings,Nairobi ,Transfer,"KES 12,000",Successful,Cash
+C047,2026-02-13,Savings,Kisumu,Deposit,59000,Success,Mobile Banking
+C010,06/01/2026,Savings,Nakuru,Deposit,9500,Successful,Cash
+ C030,30-01-2026,Current,mombasa,Transfer,50500,Successful,Cash
+C016,2026-04-10,Current,Nairobi,Withdrawal,"KES 64,000",Successful,Card
+C30,2026-05-17,Current,Mombasa,Transfer,24000,Successful,Mobile Banking
+C070,2026-03-09,Savings,Nairobi ,Transfer,"68,500",Successful,Atm
+C070,18/06/2026,Savings,Nairobi,Transfer,4000.00,Failed,Mobile Banking
+,05-01-2026,Savings,Kisumu,Withdrawal,25500,Successful,Cash
+C043,2026-03-04,Current,Nakuru,Withdrawal,"21,000",Successful,ATM
+C036,24/02/2026,Savings,Thika,Withdraw,59500,Successful,Agent
+C67,22-Jun-2026,Savings,Kisumu,Deposit,"94,500",Pending,atm
+C020,2026-05-04,Current ,Nakuru,Withdrawal,127500,Successful,Cash
+C004,2026-01-03,Business,Nairobi,Deposit,"KES 36,000",Successful,Agent
+C020,03-May-2026,Current,Nakuru,Deposit,20000,Success,Agent
+C051,2026-02-14,Savings,Thika,Deposit,"40,500",successful,ATM
+c022,25-03-2026,current,Thika,Transfer,16000,Successful,Mobile Banking
+C047,2026-03-16,Savings,Kisumu,Deposit,16500,Successful,Mobile Banking
+C005 ,2026-04-08,Savings,NAKURU,WITHDRAWAL,34000,successful,Mobile Banking
+C-041,22-02-2026,Business,Nakuru,Transfer,"160,500",SUCCESS,M-Banking
+C62,2026-03-14,savings,Nakuru ,Transfer,31500,Successful,Cash
+C041,2026/01/26,Business,Nakuru,Withdrawal,110000.00,Successful,ATM
+C067,2026-04-01,Savings,KISUMU,Withdrawal,32000,PENDING,Cash
+C040,11/03/2026,Savings,Kisumu,Deposit,29500,Pending,ATM
+C020,2026-02-05,Current,nakuru,withdrawal ,21500.00,Successful,Atm
+C020,2026-03-16,CURRENT,Nakuru,Withdrawal,8000,Successful,M-Banking
+C038,02/05/2026,Savings,kisumu,Withdrawal,"45,500",Pending,Mobile Banking
+C033,27/01/2026,Savings,Mombasa,Deposit,7500,SUCCESS,CARD
+C039,2026-04-10,Savings,Eldoret,deposit,"KES 272,000",Successful,Mobile banking
+C051,2026/06/01, Savings ,Thika,Transfer,56500,Successful,Mobile Banking
+C008,2026/01/03,Savings,Nairobi,Deposit,15500.00,Successful,atm
+C005,2026-03-13,Savings,Nakuru ,Transfer,"27,500",Successful,Cash
+C046,2026-05-13,Savings,Kisumu,Deposit,"34,000",Successful,ATM
+c048,25-Feb-2026,Savings,Eldoret,Deposit,10500,successful,card
+C026,10-Apr-2026,Savings,Nakuru,Deposit,94500,Successful,Mobile Banking
+C067 ,2026-01-24,Savings,Kisumu,Deposit,82000,Successful,Cash
+c049,04-02-2026,CURRENT,Thika,Withdrawal,17000,Successful,mobile banking
+C041,2026/03/14,Business,Nakuru,Withdrawal,61000,Successful,Mobile Banking
+C003,2026/06/17, Savings ,Kisumu,DEP,56000.00,SUCCESS,ATM
+C061,2026-03-08,Current,Thika,Withdrawal,"15,500",Successful,Cash
+C003,2026-06-04,SAVINGS,Kisumu,Transfer,Ksh42500,Successful,Cash
+C015,11-04-2026,Savings,Thika,TRANSFER,37500,Successful,ATM
+C15,01/04/2026,Savings,Thika ,Withdraw,23500,Pending,Cash
+C054,2026-03-20,Saving,kisumu,Withdraw,20000,Successful,Mobile Banking
+C-047,2026-01-19,SAVINGS,Kisumu ,Deposit,"KES 136,000",successful,Cash
+C024,11/04/2026,Savings,Nakuru,Transfer,36500,Failed,Atm
+C068,2026/05/25, Savings ,Thika,Transfer,30500.00,Pending,CARD
+C064,2026-06-04,current,Nairobi,Transfer,"75,000",Successful,Mobile banking
+C062,2026/02/24,SAVINGS,nakuru,Transfer,Ksh51000,Successful,Atm
+C034,2026-04-21,Savings,Mombasa,DEP,39000,successful,Cash
+ C040,17-Jun-2026,Savings,Kisumu,deposit,34000,Successful,Card
+C065,31-Jan-2026,CURRENT,Thika,Deposit,18500,Successful,ATM
+C015,2026-03-18,Savings,Thika,DEP,9500,Success,M-Banking
+C074,TBC,Savings,Kisumu,Deposit,"28,500",Successful,Cash
+C023,01/04/2026,Current ,Mombasa,Transfer,12500,Success,Card
+C069,2026-04-15,Current,thika,Withdrawal,"36,000",Successful,Mobile Banking
+C010,14/02/2026,Savings,Nakuru,Transfer,13500,Successful,mobile banking
+C051,18-Mar-2026,savings,Thika,deposit,,Successful,Mobile Banking
+C010,08-02-2026,Current,Nakuru,Deposit,22000,Success,mobile banking
+ C033,2026-01-10,Saving,Mombasa,Deposit,12500,Successful,Atm
+C031,2026-04-19,Savings,Kisumu,Transfer,"51,500",Failed,Mobile Banking
+C014,11/05/2026,Savings,Nairobi,Deposit,"84,000",Failed,Cash
+C059,2026-01-28,Current,Kisumu,Transfer,17500,Successful,Mobile Banking
+C-016,2026-01-18,Current,Nairobi ,Withdrawal,41500,Successful,Mobile banking
+C036,2026-06-09,savings,Thika,Deposit,146500,Successful,mobile banking
+C033,2026-05-26,Current,mombasa,Deposit,18500,successful,Mobile Banking
+C038,2026-05-28,SAVINGS,Kisumu,Withdrawal,15000,Successful,ATM
+C-070,06-01-2026,Saving,Nairobi,Withdrawal,17000,Successful,Cash
+C044,2026-02-25,current,Nakuru,Withdrawal,57000,SUCCESS,Cash
+C068,2026-01-17,savings,Thika,Deposit,"47,000",Successful,Mobile Banking
+C067,2026-05-05,Savings,Kisumu ,Deposit,50000,Failed,cash
+C070,2026-03-11,Savings,Nairobi,Deposit,71500,Successful,Mobile Banking
+ C039,2026-02-08,Saving,Eldoret,Deposit,27000,Successful,Card
+C067,2026-06-24, Savings ,Kisumu,Withdrawal,23500,Successful,Agent
+C034,07-03-2026,Savings,Mombasa,Withdrawal,"KES 10,500",Successful,Mobile Banking
+C038,2026-05-22,SAVINGS,KISUMU,TRANSFER,8000,Failed,Mobile Banking
+C020,2026-01-03,Current,NAKURU,Deposit,20000,Successful,Mobile Banking
+C051,07-02-2026,Savings,thika,Withdrawal,"KES 40,000",Successful,Mobile Banking
+C003,2026-02-12,Savings,Kisumu ,Deposit,"35,000",Successful,Mobile Banking
+C036,2026-02-24,Savings,Thika,Deposit,103000,Successful,ATM
+C067,20-Mar-2026,savings,Kisumu,Deposit,66000,Successful,Cash
+C044,21-Jan-2026,CURRENT,Nakuru,Withdrawal,Ksh43500,Failed,Agent Banking
+C020,2026-04-11,CURRENT,Nakuru,TRANSFER,20000,Success,M-Banking
+C043,2026-05-24,Current,Nakuru,TRANSFER,Ksh30000,Success,Cash
+C-018,14/01/2026,BUSINESS,Nairobi,Withdrawal,41000,Success,ATM
+C064,2026/04/16,CURRENT,Nairobi,TRANSFER,27000.00,successful,mobile banking
+C070 ,24/02/2026,Savings,Nairobi,TRANSFER,22000,Successful,AGENT
+C042,09-Mar-2026,Savings,NAKURU,Deposit,38000,failed,Mobile Banking
+C010,2026/02/18,savings,Nakuru,Deposit,175500,successful,ATM
+C066,2026-05-29,Savings,Nakuru,Deposit,"14,500",Successful,Atm
+C025,2026-01-06,Current,Thika,Transfer,2000,Successful,Cash
+C002,2026-04-14,Savings,Kisumu,Withdrawal,15000,Successful,Cash
+C033,2026-02-17,Savings,MOMBASA,Deposit,8500,successful,mobile banking
+C027,2026-06-20, Savings ,Mombasa,Withdrawal,112000,Failed,Mobile Banking
+ C027,2026-04-16,Savings,mombasa,Transfer,22500,Failed,Mobile Banking
+C009,19-06-2026,Saving,Nairobi,Transfer,14000,Successful,ATM
+C041,2026-02-25,Business,Nakuru,withdrawal ,,Successful,ATM
+C010,14-06-2026,Savings,Nakuru,DEP,Ksh36500,Successful,M-Banking
+ C036,2026-03-12,Savings,Thika,Deposit,"95,000",Successful,Mobile Banking
+C013,2026/06/10,Savings,Nakuru,Transfer,91000,Successful, Cash
+C031,24/02/2026,Savings,Kisumu,Withdrawal,,Failed,Agent Banking
+C049,2026-04-16,CURRENT,Thika,Withdrawal,36500,Successful,Mobile Banking
+C057,2026/06/10,Savings,Eldoret,deposit,"KES 41,500",Successful,Mobile Banking
+C013,03/05/2026,Savings,Nakuru,Deposit,Ksh24500,PENDING,Agent
+C018,30/01/2026,BUSINESS,Nairobi,WITHDRAWAL,"11,500",Successful, Cash
+C068,2026-13-05,Savings,Thika ,Transfer,89500,Successful,Mobile Banking
+C074,2026-06-26, Savings ,KISUMU,Withdrawal,57000.00,Successful,Mobile Banking
+C052,22-Apr-2026,current,Eldoret,transfer,16000.00,Successful, Cash
+C039,16/06/2026,Savings,eldoret,Deposit,"36,000",Failed,Agent Banking
+C009,03/04/2026,Savings,Nairobi,TRANSFER,Ksh24500,Successful,Mobile Banking
+C045,2026-06-24,Savings,Eldoret,WITHDRAWAL,18000,Successful,Mobile Banking
+C060,05/02/2026,Savings,Kisumu,TRANSFER,18000,Successful,Mobile Banking
+C073,07-Jan-2026,Current,Nakuru,Transfer,14500,successful,ATM
+C043,2026-01-15,Current,Nakuru,Deposit,6000,Success,Cash
+C051,2026/04/29,Savings,Thika,Deposit,"20,500",Successful,ATM
+C038,02-Feb-2026,Saving,Kisumu,TRANSFER,9500,Successful,ATM
+C069,29-Mar-2026,CURRENT,Thika,Deposit,84500,Pending,cash
+C060,2026-02-30, Savings ,Kisumu,Deposit,"KES 27,000",successful,Mobile Banking
+C006,2026-03-23,Savings,Thika,Deposit,5500,Successful,Cash
+C066 ,2026-03-30,Savings,Nakuru,Deposit,6500,Successful,Mobile Banking
+C019,2026-03-09,Savings,KISUMU,Transfer,13500,Successful,Mobile Banking
+C-039,2026-03-03,Savings,Eldoret,TRANSFER,101500,Successful,M-Banking
+C019,25-May-2026,Savings,Kisumu ,Deposit,24500,Successful, Cash
+C068,2026-02-27,Savings,Thika,Withdrawal,Ksh24000,Success,M-Banking
+C041,27-Jun-2026,BUSINESS,Nakuru,Deposit,52500.00,SUCCESS,Cash
+C058,2026-04-24,Savings,Thika,Transfer,"14,500",Successful,Agent
+C067,11-02-2026, Savings ,Kisumu,Deposit,91500,Success,Cash
+C066,2026-05-25,Savings,Nakuru ,Deposit,10000,Successful,Mobile Banking
+C071,2026-04-19,Savings,Thika,Transfer,8500,SUCCESS,ATM
+C-045,2026-03-04,savings,Eldoret,Deposit,100500,successful,Cash
+C064,2026-02-25,Current,nairobi,deposit,118000,Successful,Cash
+C003,14-04-2026,SAVINGS,Kisumu,Transfer,43500,successful,Cash
+C049,06/06/2026,CURRENT,Thika,Withdrawal,"194,000",SUCCESS,Cash
+C003,2026-02-05,Savings,Kisumu,deposit,"49,500",Successful,Mobile Banking
+C051,28-05-2026,Savings,Thika,Withdrawal,102000,Successful,Atm
+C045,2026/06/24,SAVINGS,Eldoret,Deposit,47000.00,Successful,Agent
+C052,2026-06-26,Current,Eldoret,withdrawal ,"7,000",Success,ATM
+C074,2026-06-14, Savings ,Kisumu,Withdrawal,"6,500",Success,Agent
+C49,2026/05/08,Current ,Thika,Transfer,147000,Successful,M-Banking
+c050,24-Feb-2026,Savings,Mombasa,DEP,12000,Successful,Cash
+C061,2026-05-08,Current,Thika,Deposit,54500,Successful,Mobile Banking
+C026,,Savings,nakuru,Withdrawal,29500,Fail,Card
+C014,2026/03/07,Savings,Nairobi,Deposit,Ksh19500,Successful,Mobile Banking
+C060,2026-02-25, Savings ,Kisumu,Transfer,20500,Successful,atm
+C045,28-04-2026,Savings,Eldoret,Withdrawal,7000,Successful,Cash
+C050,2026-04-11,Savings,Mombasa,Withdrawal,"KES 6,000",Successful,Mobile Banking
+C015,2026-04-08,Savings,THIKA,transfer,"37,000",Successful,Agent
+C018,2026-02-23,Business,Nairobi,Deposit,"KES 17,000",Successful,Mobile Banking
+C035,07-01-2026,Savings,Mombasa,DEP,6500,Successful,ATM
+C057,08/03/2026,SAVINGS,Eldoret,Deposit,"23,000",Successful,Mobile Banking
+C14,09-Jan-2026,Savings,Nairobi,Transfer,108500.00,Success,cash
+C038,2026-04-17,Savings,kisumu,Deposit,7500,Successful,ATM
+C016,2026-03-20,current,Nairobi,Withdrawal,"23,000",PENDING,Mobile Banking
+C39,2026-01-21,Saving,Eldoret,deposit,"54,000",Successful,Cash
+C051,2026-04-20, Savings ,Thika,Withdrawal,Ksh80500,Successful,Cash
+C013,11/05/2026,Savings,Nakuru,transfer,9500,Pending,Agent
+C062,2026-06-25,Saving,Nakuru,Withdrawal,Ksh42000,pending,Mobile Banking
+C041,13/06/2026,Biz,NAKURU,deposit,27000,Successful,Mobile Banking
+ C018,2026-03-07,Business,Nairobi,Deposit,34500,Successful,ATM
+C13,2026-06-18,savings,Nakuru,Deposit,25000,Pending,Agent
+C019,2026-04-22, Savings ,KISUMU,Withdraw,"22,500",Successful,Mobile Banking
+C069,2026-04-28,Current,Thika,Deposit,"126,000",Successful, Cash
+C067,20/05/2026,Savings,Kisumu,Deposit,64500,Successful,agent
+C003,12-04-2026,Savings,Kisumu,Withdrawal,"36,000",Success,Agent
+C016,2026-03-20,current,Nairobi,Withdrawal,"23,000",PENDING,Mobile Banking
+C003,2026-03-18, Savings ,Kisumu ,Deposit,"259,500",Successful,Mobile Banking
+C-030,18-Apr-2026,Current,mombasa,TRANSFER,"KES 5,000",SUCCESS,Mobile Banking
+C025 ,2026-04-07,Current,Thika,Withdrawal,"KES 13,000",Successful,Card
+C045,21-04-2026,Savings,Eldoret,Deposit,"93,500",Successful,Cash
+C068,2026/04/22,Savings,Thika,Transfer,112000,Pending,Mobile banking
+C030,2026-01-21,current,Mombasa,TRANSFER,23000,Successful,Mobile Banking
+C064,2026-02-30,Current ,Nairobi,DEP,11000,Pending,M-Banking
+C060,2026-01-30,Savings,Kisumu,Withdrawal,29000,Successful,Mobile Banking
+C-012,08-04-2026,Current,Kisumu,Deposit,"26,000",Successful,atm
+C068,16-Feb-2026,Saving,Thika,Transfer,"17,000",Successful,Card
+ C061,2026-03-30,Current,Thika,Withdrawal,44500.00,Successful,Mobile Banking
+C30,2026-05-06,Current,MOMBASA,Deposit,8888888,Successful,Card
+C041,2026-05-21,Business,Nakuru,Deposit,66500,Successful,Atm
+C041,31-03-2026,Business,NAKURU,Withdrawal,Ksh29500,successful,ATM
+C047,2026-01-08,Savings,Kisumu,Deposit,Ksh13000,successful,Mobile Banking
+C069,22-01-2026,Current ,Thika,Withdraw,28000.00,Successful,Mobile Banking
+C057,19-03-2026,Savings,Eldoret,Deposit,3500,SUCCESS,Mobile Banking
+C-055,2026-13-05,Savings,NAKURU,Transfer,"KES 8,000",Successful,Cash
+C049,2026-06-11,Current,thika,Transfer,96500,Pending,Cash
+C069,00/00/2026,Current,Thika,Transfer,"496,500",SUCCESS,Mobile Banking
+ C057,TBC,savings,Eldoret,Deposit,45000,Successful,Agent Banking
+,2026-01-09, Savings ,Eldoret,Transfer,15000,Success,Mobile Banking
+C030,15/04/2026,Current,Mombasa,Deposit,25500.00,Successful,Agent
+C042,2026-03-30, Savings ,Nakuru,DEP,9000,Successful,Mobile Banking
+ C036,27-May-2026,Savings,Thika,deposit,61500,Pending,Mobile Banking
+C051,2026-03-04,Savings,Thika,Withdrawal,"KES 50,000",successful,ATM
+C-054,2026-06-07,Savings,Kisumu,Transfer,48500,SUCCESS,Cash
+C018,12-Jan-2026,business,nairobi,Withdrawal,11000,Successful,Card
+C067,2026-02-22,SAVINGS,Kisumu,deposit,abc,Successful,Atm
+C058,2026-06-17,Savings,Thika,Withdrawal,24500,SUCCESS,Mobile Banking
+C57,2026-05-31, Savings ,Eldoret ,Deposit,27000,successful,ATM
+C042,23-May-2026,Savings,Nakuru,Deposit,3500.00,successful,Mobile Banking
+ C003,2026/06/07,Savings,Kisumu,WITHDRAWAL,"KES 50,500",SUCCESS,Cash
+C067,21-Mar-2026,Savings,Kisumu,DEP,61500.00,Successful,ATM
+C031,2026-03-22,Savings,Kisumu,Deposit,105000,Failed,Atm
+C-043,31/02/2026,Current,Nakuru,Transfer,31000,Successful,Cash
+C057,2026-05-19, Savings ,eldoret,Deposit,54000,Pending,Mobile Banking
+C051,08/05/2026,Savings,Thika,TRANSFER,,Successful,Agent
+C-043,2026-04-27,Current,Nakuru,Withdrawal,24000.00,Successful,Card
+C050,18/05/2026,Savings,Mombasa,Deposit,145500,Pending,ATM
+C017 ,02-04-2026, Savings ,Kisumu,Withdrawal,"13,000",Successful,Mobile Banking
+ C039,2026-02-28,Savings,Eldoret,Deposit,22000,Successful,Mobile Banking
+C041,2026-04-09,Business,Nakuru,Deposit,33000,Successful,Mobile banking
+C069,2026-04-02,Current,Thika,Deposit,"48,500",Successful,Cash
+C069,17-Apr-2026,Current ,Thika,Transfer,35500,Successful,M-Banking
+C064,2026-05-08,CURRENT,Nairobi,deposit,"KES 142,500",Success,mobile banking
+C030 ,2026-06-14,Current,Mombasa,Withdrawal,"77,500",successful,Cash
+C016,2026-04-20,current,Nairobi,Deposit,"11,000",Success,Cash
+C064,2026/02/02,Current,Nairobi ,Deposit,29000.00,successful,Mobile Banking
+C030,2026-06-24,Current,Mombasa,deposit,Ksh28500,successful,atm
+C052,2026-06-07,Savings,eldoret,deposit,16500,Successful,Mobile Banking
+C068,,Savings,Thika,Withdrawal,88500.00,Successful,Cash
+C046,2026-01-17,Savings,Kisumu ,Withdrawal,18000,SUCCESS,AGENT
+C014,21/06/2026,Savings,Nairobi,Withdrawal,38000,Successful,ATM
+C068,18-06-2026,Savings,Thika,TRANSFER,"51,500",Successful,Card
+C051,11-02-2026,Savings,Thika,deposit,41000,Successful,Agent
+C037,2026-01-27,Current,Eldoret,Transfer,19500,successful,Mobile Banking
+C033,2026-03-27,Current,Mombasa ,Deposit,12000.00,Successful,Mobile Banking
+C022,21-02-2026,Current,Thika,Withdrawal,12000,Successful,Cash
+C053,13/06/2026,Savings,Nairobi ,Deposit,Ksh22000,Success,Mobile Banking
+,2026-01-16,Savings,Thika,Deposit,"KES 50,500",Successful,ATM
+ C019,2026/05/05,savings,Kisumu,Deposit,73000,SUCCESS,Cash
+C046,2026-04-09,Savings,Kisumu,Deposit,Ksh21000,Successful,Mobile Banking
+C060,2026-06-06,Savings,Kisumu,Withdrawal,23500,Success,ATM
+C005,2026-02-10,Savings,Nakuru,DEP,"25,500",Successful,Mobile banking
+C051,2026-06-05,Savings,Thika,Withdraw,"KES 27,500",Successful,Atm
+C039,2026/04/26,Savings,Eldoret,deposit,51000,Successful,M-Banking
+C003 ,07/03/2026,Savings,Kisumu,Deposit,,Successful,Mobile Banking
+C040,2026-05-04, Savings ,KISUMU,Deposit,91000,Successful,ATM
+C052,2026-02-16,Current,Eldoret,DEP,16500,Successful,Mobile Banking
+C054,2026-03-21,Savings,Kisumu ,Withdrawal,,Successful,Cash
+C015,2026-02-27,Savings,Thika,Withdrawal,"KES 29,000",Success,Card
+c069,07-01-2026,Current ,Thika,deposit,100000.00,Successful,Mobile Banking
+C045,26-04-2026,Savings,Eldoret,Deposit,23000,Successful,M-Banking
+C015,2026-02-09,Savings,Thika,DEP,11000,Successful, Cash
+ C005,25/02/2026,Savings,Nakuru,Transfer,9500,Successful,Mobile Banking
+C041,2026-02-02,BUSINESS,Nakuru,Deposit,"33,500",successful,Mobile banking
+C026,2026-01-20,Savings,Nakuru,Deposit,67000,Successful,atm
+C-016,22-Feb-2026,Current ,Nairobi,Deposit,16000,Success,Cash
+C043,2026-05-24,Current,Nakuru,TRANSFER,Ksh30000,Success,Cash
+C038,16-Apr-2026,Savings,kisumu,Withdrawal,"91,500",SUCCESS,M-Banking
+C-070,21/05/2026,Savings,Nairobi,Withdraw,11500,Success,Cash
+C051,2026/05/07,Savings,Thika,Deposit,90000,Successful,ATM
+C046,2026-04-06,Savings,Kisumu ,Deposit,26500,Successful,Mobile banking
+C049,2026/04/16,Current,thika,Transfer,Ksh11500,Success,Mobile Banking
+C071,20/03/2026,SAVINGS,Thika ,TRANSFER,"3,000",Successful,atm
+C053,2026-03-10,Savings,Nairobi,transfer,54000,Failed,Cash
+C067,2026-01-12,Savings,Kisumu,Transfer,Ksh56500,Successful,ATM
+C064,,Current,Nairobi,DEP,"KES 12,000",Successful,Cash
+C061,2026/06/01,Current,Thika,Transfer,34500,Successful,Cash
+C067,2026-03-28,savings,Kisumu,Withdrawal,Ksh59000,failed,Mobile Banking
+C045,31/01/2026,Savings,Eldoret,Deposit,22500,Successful,M-Banking
+C050,13-05-2026,Savings,mombasa,Withdrawal,"KES 32,000",Successful,Mobile Banking
+C064,2026/01/19,current,Nairobi,Withdrawal,41000.00,Successful,Mobile Banking
+C041,2026-04-28,BUSINESS,Nakuru,Deposit,,Successful,Atm
+C054,04/02/2026,Savings,KISUMU,Withdrawal,ten thousand,Successful,Card
+C015,2026/02/10,Savings,Thika,TRANSFER,37500,Pending,Agent
+C051,2026-04-03,Savings,Thika,Deposit,83000,Failed,cash
+C009,04-Mar-2026, Savings ,nairobi,transfer,TBC,Successful,Agent
+C012,2026-04-22,Current,Kisumu,Transfer,8000,Successful,Agent
+C006,2026-04-25,Savings,Thika,Deposit,12000,SUCCESS,mobile banking
+C014,01-04-2026,Savings,Nairobi,Withdrawal,"155,500",Success,Mobile Banking
+C057,2026-02-20,Savings,Eldoret,Withdrawal,21000.00,Successful,M-Banking
+C019,2026-04-13,Savings,Kisumu ,Withdrawal,16000,Successful,Mobile banking
+ C030,23/06/2026,Current,Mombasa,withdrawal ,Ksh27000,Successful,cash
+C049,30-Jan-2026,Current,thika,TRANSFER,27500,Successful,ATM
+C-032,2026-02-13,Current,Mombasa,Deposit,"24,500",SUCCESS,M-Banking
+C040,23-Jan-2026,Savings,kisumu,Deposit,38000,Successful,M-Banking
+C020,2026-04-14,Current,NAKURU,deposit,"18,500",Successful,atm
+C016,2026-01-19,Current,Nairobi,Deposit,10500,Successful,Atm
+C066,10/01/2026,Savings,Nakuru,Withdrawal,26500,Success,Atm
+C068,2026-06-13,savings,Thika,TRANSFER,31500.00,Successful,Cash
+C051,2026-02-14,Savings,Thika,Deposit,"40,500",successful,ATM
+ C067,,Saving,Kisumu ,Deposit,12500,successful,Mobile Banking
+C-042,26/04/2026,Savings,Nakuru ,transfer,12000,Successful,Card
+C-045,2026-03-25,Savings,eldoret,deposit,"50,000",Successful,Cash
+C039,2026-06-13,Savings,Eldoret,WITHDRAWAL,21000,Successful,mobile banking
+C045,2026-02-02,savings,Eldoret,Withdrawal,Ksh72000,successful,mobile banking
+C003,2026-05-20,Savings,Kisumu,Withdraw,73500,Successful,cash
+C010,22/01/2026,SAVINGS,Nakuru,Withdrawal,Ksh22000,Successful,ATM
+C024,2026-06-23,Savings,Nakuru,Deposit,10000.00,Successful,Mobile Banking
+C027,29-03-2026,Savings,Mombasa,Withdrawal,"KES 20,500",failed,ATM
+C029,2026-05-25,Current,Eldoret,Withdrawal,"26,500",Success,ATM
+C029,not-a-date,Current,eldoret,Withdrawal,25000,SUCCESS,Mobile Banking
+C016,2026-06-19,Current,NAIROBI,deposit,84000.00,Successful,Mobile Banking
+C15,2026-06-20,Savings,Thika,Withdrawal,51500,Failed,Agent
+C014,2026-06-27,Savings,Nairobi,Deposit,"22,500",Successful,Mobile Banking
+,14-03-2026,current,Eldoret,deposit,16500,Successful,Mobile Banking
+C046,2026-04-18,Savings,Kisumu,Deposit,18000,Successful,Atm
+C009,09/03/2026,SAVINGS,Nairobi,Withdrawal,24500,Successful,Atm
+C004,2026-02-13,Business,NAIROBI,withdrawal ,24000,Successful,Atm
+c011,26/02/2026,Savings,Eldoret,Transfer,15500.00,Successful,Mobile Banking
+C058,2026-05-13, Savings ,Thika,Deposit,9500.00,Successful,ATM
+C041,25/02/2026,Business,Nakuru,Transfer,17500.00,Successful,Cash
+C046,12/02/2026,Saving,Kisumu,TRANSFER,40000,Successful,Card
+C068,2026-05-10,Savings,THIKA,Withdrawal,39000,SUCCESS,Card
+C014,2026/06/17,Savings,Nairobi,Transfer,Ksh50500,Successful,Mobile Banking
+C042,01-05-2026,Savings,Nakuru,Deposit,57000.00,successful,Cash
+C052,2026-06-15,Current,Eldoret ,Deposit,13000,Successful,Cash
+C022,2026/06/26,current,Thika,Withdrawal,Ksh59000,Pending,Mobile Banking
+C059,22/01/2026,Current,Kisumu,deposit,3500,Successful,ATM
+C036,25/04/2026,Savings,Thika,transfer,29500,Successful,Mobile Banking
+C069,2026-03-13,Current,Thika,Deposit,10500,SUCCESS,ATM
+C047,2026-05-21,Savings,Kisumu,Withdrawal,Ksh38500,Successful,Cash
+C018,2026-06-22,Business,nairobi,Withdrawal,-8500,Successful,ATM
+C036,21-05-2026,Savings,Thika,Withdrawal,57500,Successful,Cash
+C031,2026-05-28,Savings,Kisumu,Deposit,33000,failed ,Mobile Banking
+C044,14-03-2026,current,Nakuru,Deposit,32500,Successful,Card
+C060 ,2026/01/16,Savings,KISUMU,Deposit,15500,Success,Card
+C041,2026-01-30,Business,Nakuru,Transfer,"KES 70,000",Failed,Mobile Banking
+C031,04/04/2026,Savings,Kisumu,Withdrawal,7500,Successful,Mobile Banking
+C053,2026-03-31,Savings,Nairobi,Deposit,56000.00,Successful,ATM
+C015,03-01-2026,Savings,Thika,Withdrawal,"20,500",successful,ATM
+C063,2026-02-02,Savings,Eldoret,Deposit,9500,Successful,ATM
+C47,11/06/2026, Savings ,Kisumu,Withdrawal,4000,Successful,Mobile Banking
+C061,2026-06-10,Current,Thika,WITHDRAWAL,"KES 10,500",Failed,atm
+C045,2026-04-07,SAVINGS,ELDORET,Withdrawal,28000,Successful,Mobile Banking
+C052,17/05/2026,Current,ELDORET,deposit,"245,500",SUCCESS,Cash
+C003,2026-03-24,Savings,Kisumu,deposit,Ksh95500,successful,Cash
+C038,2026-04-12,SAVINGS,Kisumu,Transfer,"15,000",successful,ATM
+c036,2026-01-21,Savings,Thika,Transfer,62000,Successful,mobile banking
+C-036,2026-02-15,savings,Thika,Withdrawal,"KES 101,000",Successful,M-Banking
+C069,2026-03-16,current,Thika,Deposit,51500.00,Successful,ATM
+ C027,06/06/2026,Savings,Mombasa,Deposit,"KES 13,500",Successful,Mobile Banking
+C052,2026-06-28,Current,Eldoret,Withdrawal,,Successful,Mobile Banking
+C030,2026-02-14,CURRENT,Mombasa,Deposit,"KES 304,500",Successful,Mobile Banking
+C040,2026-06-10,SAVINGS,Kisumu,Withdrawal,"8,000",Successful,CARD
+C054,20-May-2026,Savings,Kisumu,withdrawal ,"19,000",Successful,ATM
+C074,2026-02-27,SAVINGS,Kisumu,deposit,30000,Success,Mobile Banking
+C069,2026-01-21,CURRENT,Thika,Withdrawal,abc,Successful,Card
+C016,2026-01-16,CURRENT,Nairobi,transfer,6000,Successful,M-Banking
+C008,16-Feb-2026, Savings ,Nairobi ,Withdraw,10500,Successful,Cash
+C-028,2026-01-11,Savings,Nairobi,Transfer,"13,500",Successful,ATM
+C045,2026-01-23,Savings,Eldoret,Transfer,32000,Success,Mobile Banking
+C022,2026-02-02,Current,Thika,Transfer,--,Successful,M-Banking
+C048,07/06/2026,Savings,ELDORET,Transfer,12000,Successful,Cash
+C004,31/02/2026,business,Nairobi,Deposit,45000,Fail,Mobile Banking
+C043,2026-01-23,Current,Nakuru,Withdrawal,"34,000",successful,ATM
+C036,2026-05-01,SAVINGS,Thika,Withdrawal,66500,Successful,Mobile Banking
+C023,03-Feb-2026,Current,Mombasa,deposit,16000,Successful,Mobile Banking
+C051,2026-02-28,Savings,THIKA,withdrawal ,Ksh606000,successful,Card
+C46,2026/04/07,Savings,kisumu,Withdraw,3000,Successful,agent
+C012,2026-02-27,Current,Kisumu,Deposit,"46,500",Successful,ATM
+C027,16/03/2026,Savings,mombasa,Withdrawal,84000,Failed,Mobile Banking
+C067,01-Apr-2026, Savings ,Kisumu ,Withdrawal,"KES 76,000",Successful,Mobile Banking
+C066,2026-05-25,Savings,Nakuru ,Deposit,10000,Successful,Mobile Banking
+C051,2026-06-27,Savings,Thika,WITHDRAWAL,60500,Successful,Agent
+C053,2026-05-19,Savings,Nairobi,Transfer,17000,Successful,ATM
+C047,08/05/2026,Savings,Kisumu,Withdrawal,"32,500",Successful,mobile banking
+C031,2026-01-11,Savings,Kisumu,TRANSFER,"21,000",successful,card
+C046,01-05-2026,Savings,Kisumu,TRANSFER,"15,500",Pending,Card
+ C020,2026/05/07,current,Nakuru,Transfer,Ksh19000,Successful,Cash
+C067,2026-02-10,Savings,Kisumu,Deposit,282000,Success,CARD
+C058,2026-04-08,SAVINGS,thika,Deposit,Ksh15000,Pending,Card
+C004,2026-05-17,Business,Nairobi,Deposit,10000.00,Successful, Cash
+C061,2026-01-23,Current,Thika,Withdrawal,84500,Successful,M-Banking
+C036,2026-01-19,Savings,Thika,Withdrawal,"113,000",successful,atm
+C022,04/06/2026,Current,Thika,Withdrawal,"KES 9,000",Success,Card
+C071,,Savings,Thika,WITHDRAWAL,"KES 25,500",Successful,Mobile Banking
+c053,15-Mar-2026,SAVINGS,Nairobi,transfer,18500,Successful,Mobile Banking
+ C051,2026-01-15,Savings,Thika,DEP,30000,Successful,M-Banking
+c044,2026-01-25,Current,Nakuru,Deposit,7500,Successful,Mobile Banking
+C016,2026-04-29,Current,Nairobi ,Withdrawal,"25,000",SUCCESS,Mobile Banking
+C-045,2026-03-08,Savings,ELDORET,Transfer,"126,500",Successful,Mobile banking
+C038,2026-04-27,Savings,Kisumu ,Deposit,Ksh8000,Successful,ATM
+ C052,2026-03-07,Current,Eldoret,Withdrawal,"16,000",Successful,Cash
+C060,2026-03-14,savings,Kisumu,Transfer,28500,successful,ATM
+C-067,2026-01-11,Savings,Kisumu,Deposit,21500,successful,Mobile Banking
+C049,2026-03-02,Current,Thika,Withdraw,28000,SUCCESS,Card
+C007,06-02-2026,savings,Eldoret,Withdrawal,11000,Successful,mobile banking
+C002,08-Feb-2026,Savings,Kisumu,Deposit,"8,000",Successful,Mobile Banking
+C048,2026/02/06,Savings,Eldoret,Withdrawal,1000,successful,Cash
+C051,14/01/2026,SAVINGS,Thika,Transfer,102000.00,successful,Atm
+ C036,15-04-2026,Savings,Thika,Transfer,18500,Successful,Mobile Banking
+C005,2026-03-01,Savings,Nakuru ,Withdrawal,92500.00,Successful,Agent Banking
+C020,2026-04-25,Current,nakuru,Withdrawal,47000.00,Pending,Mobile Banking
+C010,2026-13-05,Current,Nakuru,Deposit,10000,successful,Mobile banking
+C046,12/06/2026,Savings,Kisumu,Transfer,72000,Successful,Mobile Banking
+C068 ,,Savings,thika,Deposit,"65,000",SUCCESS,M-Banking
+C056,2026-05-10,Current,Thika,Deposit,17000,Failed,Cash
+C40,05-Feb-2026,Savings,Kisumu,Withdrawal,10500,Successful,Mobile banking
+C009,10/02/2026,Saving,Nairobi ,Transfer,6000,Successful,Atm
+C005,2026-01-22,savings,Nakuru,Transfer,Ksh44000,Successful,Agent
+C015,16-Jun-2026,Savings,Thika,Deposit,24500,Pending,Mobile banking
+C054,2026-05-10, Savings ,kisumu,transfer,10000.00,successful,ATM
+C003,2026/02/17, Savings ,Kisumu,transfer,53000,Successful,cash
+c022,09/03/2026,Current,Thika ,DEP,20000,Pending,CARD
+C010,2026-06-13,SAVINGS,Nakuru,Transfer,47500,Successful,mobile banking
+C010,2026-01-03,Savings,Nakuru,Transfer,"19,500",Successful,ATM
+C036,31/02/2026,Savings,thika,Withdrawal,28000.00,Successful,Atm
+C057,15-04-2026,Savings,Eldoret,Withdrawal,"15,500",Successful,Mobile Banking
+C067,2026-05-28, Savings ,Kisumu,Deposit,52500,Successful,Mobile Banking
+C051,2026-04-30,savings,Thika ,Withdrawal,89000,Success,Mobile banking
+C033,2026/02/21,Current,Mombasa,deposit,39000,Successful,mobile banking
+C061,06/05/2026,Current,Thika,WITHDRAWAL,"KES 23,500",Successful,Card
+C051,2026/06/10,SAVINGS,THIKA,transfer,Ksh96000,Successful,ATM
+C039,2026-05-05,SAVINGS,Eldoret,Withdraw,51000.00,Successful,Mobile Banking
+C067,2026/02/17,Saving,KISUMU,Withdrawal,34500,Successful,Mobile Banking
+C049,2026/06/25,Current,Thika,TRANSFER,"75,500",Successful,M-Banking
+C051,2026-02-14,Savings,Thika,Deposit,"KES 54,500",Successful,Mobile Banking
+C14,2026-01-13,Saving,Nairobi,DEP,34000,Successful,Mobile Banking
+C006,2026-13-05,Savings,Thika,withdrawal ,7000,successful,Mobile Banking
+ C049,2026-01-04,Current,Thika,Transfer,89000,Successful,Cash
+C045,2026-03-23,savings,Eldoret,Withdrawal,65000,Successful,Mobile Banking
+C021,2026-01-10,Saving,Mombasa,Deposit,5500,Successful,Cash
+C004,2026-05-29,BUSINESS,Nairobi,Deposit,57500,successful,mobile banking
+ C061,20-Jun-2026,Current,THIKA,Withdrawal,"69,500",Successful,Card
+C057,2026/02/23,SAVINGS,Eldoret,Withdrawal,"143,000",Successful,Agent
+C038,22/05/2026,Savings,Kisumu ,Deposit,7000,Successful,Mobile Banking
+ C049,2026-03-05,current,Thika,withdrawal ,"31,000",Successful,Mobile Banking
+C-069,2026-01-12,Current,Thika,deposit,Ksh68500,Failed,ATM
+C069,2026-05-18,Current,Thika,Deposit,54500,SUCCESS, Cash
+C069,2026-06-25,Current,Thika,Deposit,,Successful,Cash
+C041,16-Mar-2026,Biz,Nakuru,WITHDRAWAL,27500,Successful,Atm
+C067,2026-01-21,Savings,Kisumu,Deposit,"35,000",Successful,ATM
+C062,28/03/2026,Savings,nakuru,deposit,,Successful,mobile banking
+C018,2026-02-07,Business,Nairobi,deposit,28500,Success,Mobile Banking
+c044,06-Jun-2026,Current,Nakuru ,Deposit,18500,SUCCESS,ATM
+C074,2026-06-23,Savings,Kisumu,Deposit,47000,Successful,atm
+C011,2026-04-28,Savings,Eldoret,transfer,10500,Success,Mobile Banking
+C029,2026-04-29,CURRENT,Eldoret,Withdrawal,22500,Successful,Mobile Banking
+C026,2026-05-03, Savings ,Nakuru,Deposit,15000,Failed,Cash
+C031,2026-06-15,Savings,Kisumu,Deposit,Ksh14000,Fail,M-Banking
+C018,2026-06-23,Business,NAIROBI,Withdrawal,"108,500",Successful,Mobile Banking
+C026 ,15-Jan-2026,Savings,Nakuru,deposit,28500,Successful,Mobile Banking
+C045 ,2026-04-23,SAVINGS,Eldoret,Deposit,77500,Failed,Agent
+C059,2026-02-03,Current,Kisumu,Withdrawal,"13,000",successful,ATM
+C066,31/02/2026,Savings,nakuru,Withdrawal,27500,SUCCESS,Cash
+C001,2026-01-11,savings,Kisumu,Deposit,10000.00,Pending,ATM
+C035,2026-01-03,Savings,Mombasa,Transfer,22500,failed,Agent
+C073,2026-01-09,Current,Nakuru ,TRANSFER,5000,successful,Mobile banking
+C071,06-May-2026,Savings,Thika,Deposit,32500,SUCCESS,atm
+c038,2026-04-15,Savings,Kisumu,Withdrawal,"73,500",Success,Mobile Banking
+C049,2026-06-27,Current,Thika,DEP,Ksh72000,Successful,ATM
+C016,15-05-2026,Current,Nairobi,withdrawal ,38000,Successful,Card
+C053,2026-05-01,Savings,Nairobi ,Withdrawal,18000,Failed,Mobile Banking
+C029,2026-05-25,Current,Eldoret ,Deposit,28500,Successful,Mobile Banking
+C058,31/02/2026,SAVINGS,thika,Transfer,-8500,Success,mobile banking
+C003,2026-06-04,Savings,Kisumu,Deposit,121500.00,Successful,Cash
+C038,,Savings,Kisumu,Withdrawal,22500,Successful,atm
+C071,10-Mar-2026,Savings,Thika,Withdrawal,5000,Fail,atm
+ C043,2026-03-25,CURRENT,Nakuru,Transfer,"15,000",Successful,Agent
+C068,2026-02-10,Savings,Thika,Deposit,"48,000",Successful,Agent
+C070,2026-02-11,Savings,Nairobi,Transfer,10000,Successful,Agent
+C010,2026-05-01,Savings,Nakuru,Withdrawal,24500,Successful,Mobile Banking
+C060,2026-04-16,Savings,Kisumu,Deposit,41500,Successful,cash
+C045,2026/06/09,Savings,Eldoret,Withdrawal,,SUCCESS,Cash
+C007,25/01/2026,Savings,Eldoret,Withdrawal,"10,500",successful,Cash
+C068,12/05/2026,Savings,Thika,Withdrawal,72000,Success,Mobile Banking
+C041,2026-04-07,BUSINESS,Nakuru,Withdrawal,55000.00,successful,ATM
+C064,2026-06-06,current,Nairobi,Deposit,"127,500",Successful,ATM
+C060,not-a-date,SAVINGS,Kisumu,Deposit,25000,Successful,M-Banking
+C057,2026-01-10,Savings,Eldoret,TRANSFER,Ksh19000,Success,Cash
+C017,2026/04/10,Savings,Kisumu,Transfer,"10,000",Failed,Cash
+C041,27-Jun-2026,Biz,NAKURU,Withdrawal,37500,Successful,Cash
+C052,2026-06-19,Current ,Eldoret,Transfer,"KES 19,500",Successful,card
+C052,2026-03-29,current,Eldoret,transfer,11500.00,Successful,Card
+C069,2026-01-30,Current,Thika,Deposit,141000,Successful,Cash
+C036 ,05-Apr-2026,Saving,THIKA,Transfer,20500,successful,Cash
+C058,2026-03-07,Savings,Thika,Deposit,"25,500",Pending,Card
+C-067,05-05-2026,Savings,KISUMU,Deposit,50500,Successful,Mobile Banking
+ C023,03-02-2026,current,mombasa,Withdrawal,38500.00,Successful,Atm
+C043,2026-02-26,Current,Nakuru,Withdraw,25500,Successful,Cash
+C052,2026-03-29,current,Eldoret,transfer,11500.00,Successful,Card
+C31,08-06-2026,Savings,Kisumu,Deposit,"KES 31,500",Failed,AGENT
+C067,2026/06/28,Savings,kisumu,Withdraw,189500,successful,Atm
+C034,2026-05-05,Savings,Mombasa,Deposit,"22,500",Successful,Cash
+C-041,15-Mar-2026,Business,Nakuru,deposit,"69,000",Successful,M-Banking
+C031 ,18/04/2026,Saving,Kisumu,DEP,52500,Successful,Card
+C058 ,02-03-2026, Savings ,Thika,Deposit,7000,Successful,ATM
+C017,15-Apr-2026,Savings,KISUMU,Withdrawal,19000,SUCCESS,ATM
+C058,2026-01-07,SAVINGS,Thika,Deposit,10000,Successful,Mobile Banking
+C074,2026-06-23,Savings,Kisumu,Deposit,47000,Successful,atm
+C049,19-03-2026,Current,Thika,Withdrawal,,Successful,cash
+c003,2026-05-07,Savings,Kisumu,Withdrawal,44000.00,Success,Cash
+C068,00/00/2026,Savings,thika,Deposit,43500.00,Success,Cash
+C065,17-Jan-2026,Current,Thika,Withdrawal,-3000,Successful,Mobile Banking
+C6,2026/01/19,Savings,Thika,Withdrawal,18500,Successful,Mobile Banking
+C068,20-03-2026,Savings,Thika,Withdrawal,"122,500",Successful,Mobile Banking
+C070,2026/02/06,Savings,Nairobi,Withdrawal,26500,Successful,Mobile Banking
+C068,2026/04/12,Savings,Thika,Transfer,Ksh24500,SUCCESS,Agent
+C074,30/01/2026,savings,kisumu,Withdrawal,16500,Pending,Cash
+C064,00/00/2026,Current,Nairobi,Withdraw,81000.00,Pending,ATM
+C014,2026-02-27,SAVINGS,Nairobi,Transfer,"100,500",Successful,Mobile Banking
+C019,2026-01-06,Saving,Kisumu,Deposit,"56,500",SUCCESS,CARD
+C072 ,2026-01-08,CURRENT,Thika,deposit,8500,Successful,ATM
+C020,2026-03-08,Current,Nakuru,Deposit,Ksh29000,Successful, Cash
+C005,2026-06-03,Savings,Nakuru,DEP,19500,successful,Mobile Banking
+C003,2026-04-11,Savings,Kisumu,Deposit,Ksh107000,Successful,atm
+C054,04/02/2026,Savings,KISUMU,Withdrawal,ten thousand,Successful,Card
+ C063,18/02/2026,Savings,Eldoret,Deposit,2500,Successful,Cash
+C064,2026-06-06,Current ,Nairobi,Withdrawal,"92,000",Successful,Cash
+C-051,2026-06-27,Savings,Thika,Withdrawal,60000.00,Successful,ATM
+C057,2026-06-20,Savings,Eldoret,Withdrawal,15500,successful,ATM
+c005,2026-04-27,Savings,Nakuru,Deposit,14500.00,Successful,ATM
+C035,01-Feb-2026,Savings,Mombasa,Deposit,"26,000",SUCCESS,Mobile Banking
+C025,not-a-date,Current,Thika ,Deposit,"20,000",SUCCESS,Mobile banking
+C036,2026-04-19,Savings,Thika,Deposit,112000.00,SUCCESS,Mobile banking
+C067,2026-01-04,Savings,Kisumu,Deposit,"KES 51,000",PENDING,Mobile Banking
+C045,2026-02-15,savings,Eldoret,Withdrawal,"152,000",Successful,Mobile Banking
+C021,14-Feb-2026,savings,Mombasa,Withdrawal,"18,500",Successful,Mobile Banking
+C69,27-Jun-2026,current,Thika,Withdrawal,75000,Successful,Mobile Banking
+C068,2026/04/08,Savings,Thika,Deposit,46000,Successful,Card
+c064,00/00/2026,Current,Nairobi,Withdrawal,--,Successful,ATM
+C052,14-Jun-2026,SAVINGS,Eldoret,Deposit,"23,000",Successful,M-Banking
+C032,2026-01-24,Current,Mombasa ,Deposit,7000,Successful,Mobile Banking
+C031,2026-03-31,Savings,Kisumu,Deposit,25000,Success,Mobile Banking
+C011,2026-06-18,Savings,Eldoret,Deposit,"10,500",Successful,Cash
+C003,2026-02-13,Savings,Kisumu,Deposit,50000,Successful,ATM
+C026,2026/04/30,SAVINGS,Nakuru,DEP,Ksh91000,Successful,Cash
+C038,2026-05-28,SAVINGS,Kisumu,Withdrawal,15000,Successful,ATM
+C039,2026-04-26,Savings,Eldoret,TRANSFER,289000,Successful,Agent
+C015,2026/03/10,Savings,Thika,Deposit,26000,Pending,Card
+C023,09-04-2026,Current,Mombasa,Deposit,24500.00,Successful,atm
+C-043,2026/03/01,Current,Nakuru,TRANSFER,83000,Pending,Mobile Banking
+C065,2026-02-19,Current,Thika,deposit,"10,000",Successful,Mobile Banking
+C068,2026-04-19,Savings,Thika,Transfer,53500,Successful,Cash
+C056,2026-02-19,Current,Thika ,Transfer,14000.00,Successful,Agent
+C070,02-02-2026,Savings,Nairobi,Transfer,36000,Successful,Cash
+C048 ,15-Jun-2026,Savings,Eldoret,Deposit,12500,SUCCESS,M-Banking
+C-020,2026-03-14,Current,Nakuru,Withdrawal,64000,Failed,ATM
+C047,2026-04-30,savings,Kisumu,DEP,14000,successful,AGENT
+C070,00/00/2026,Savings,nairobi,Deposit,8000,Successful,Card
+C044,2026-03-22,current,Nakuru,Deposit,42500.00,Successful,atm
+C027,22-01-2026,Savings,Mombasa,Deposit,25000,FAILED,Mobile Banking
+C019,2026-03-15,Saving,Kisumu ,Deposit,Ksh22000,Successful,Cash
+ C017,2026-13-05,savings,Kisumu,Deposit,Ksh12000,Failed,Mobile Banking
+C052,31/02/2026,Savings,eldoret,deposit,20500,Successful,Mobile Banking
+C5,2026-05-21,Savings,Nakuru,WITHDRAWAL,"18,000",Successful,Mobile Banking
+C62,2026-03-07,Savings,NAKURU,Deposit,19500.00,Successful,Agent Banking
+C069,not-a-date,Current,Thika,Withdrawal,"31,500",Successful,Mobile banking
+C045,2026-06-18,Savings,Eldoret,Deposit,43500,successful,Mobile Banking
+C014,2026-03-11,Savings,Nairobi,Deposit,N/A,Successful,Mobile Banking
+C035,2026-02-07,Savings,Mombasa,Withdrawal,36500,Successful,agent
+C-003,2026-05-20,Savings,Kisumu,Withdrawal,51500,Successful,M-Banking
+C013,2026-02-27,SAVINGS,Nakuru,deposit,8500,Success,Mobile Banking
+C052,2026-03-29,Current,Eldoret,Deposit,19000,failed,ATM
+C014,2026-02-02,Savings,Nairobi,Deposit,79500.00,Successful,Cash
+C049,15-04-2026,Current,Thika,Withdraw,68000,Successful,Agent
+C049,2026-06-26,Current,Thika,Withdrawal,52000,Successful,Cash
+C057,2026-04-22,Savings,Eldoret,Deposit,45000,Successful,ATM
+C039,2026-04-29,Savings,Eldoret,Deposit,65000.00,Successful,mobile banking
+ C005,31-03-2026,Savings,Nakuru,Deposit,7000,Successful,Mobile Banking
+C053,14-Jun-2026,savings,NAIROBI,Deposit,9000.00,Successful,Cash
+C022,28/06/2026,Current,Thika,Deposit,"10,500",Failed,ATM
+C016,22-Mar-2026,Current,Nairobi,Deposit,15500,SUCCESS,Mobile Banking
+C042,2026-03-05,Savings,Nakuru ,Transfer,24000,Successful,Mobile Banking
+C74,13/05/2026, Savings ,Kisumu,Deposit,17000,Successful,Card
+ C008,20-01-2026,Savings,Nairobi,Deposit,--,Successful,ATM
+C064,00/00/2026,Current ,Nairobi,Transfer,42500,Successful,Agent Banking
+C003,2026-05-19, Savings ,Kisumu ,Deposit,34000,Successful,Mobile banking
+C006,2026-06-21, Savings ,THIKA,Withdrawal,14500,SUCCESS,atm
+C039,2026-01-15,Savings,Eldoret,Transfer,"KES 137,500",Successful,cash
+C055,2026-02-14, Savings ,nakuru,Deposit,Ksh6500,successful,atm
+C014,2026-04-10,SAVINGS,Nairobi,Withdrawal,"160,000",Successful,Atm
+C039,2026-03-04,Savings,Eldoret,Withdrawal,57000,Successful,Mobile Banking
+C016,15-Jun-2026,Current,Nairobi,Transfer,"KES 27,500",Successful,ATM
+C045,2026-01-19,Savings,eldoret,Deposit,47500,Successful,mobile banking
+C069,2026-02-19,Current,Thika,Deposit,32000,Successful,Mobile Banking
+C058,2026-13-05,Savings,Thika,Deposit,23500,Successful,Mobile Banking
+C018,2026-05-22,Business,Nairobi,Withdrawal,7500,Failed,card
+C001,08-Jan-2026,Savings,Kisumu,TRANSFER,11000,Successful,mobile banking
+C036,01-03-2026,Savings,Thika,Deposit,54500.00,Success,Mobile Banking
+C019,2026/05/05, Savings ,Kisumu,Withdrawal,9000,Successful,ATM
+C037,2026-05-05,Current,Eldoret,withdrawal ,28000,Successful,ATM
+C040,2026-04-25,Savings,Kisumu,Withdraw,17500.00,Successful,Mobile Banking
+C062,10-03-2026,Savings,Nakuru,Withdrawal,25500,Successful,ATM
+C045,20-May-2026,savings,Eldoret,Transfer,102000,Successful,Cash
+C054,2026-04-14,Savings,Kisumu,Deposit,60000.00,Successful,mobile banking
+C039,17-Mar-2026,Savings,Eldoret,Withdrawal,20500,Successful,ATM
+C019,16-04-2026,Savings,Kisumu,Withdrawal,11000,Successful,Mobile Banking
+C036,2026-06-18,Savings,Thika,Transfer,Ksh35500,Successful,Mobile Banking
+C004,11-02-2026,Business,Nairobi,Transfer,"KES 23,500",successful,cash
+C054,2026-04-16,Savings,Kisumu,Deposit,-1200,Successful,agent
+C019,01-04-2026,Savings,Kisumu ,Transfer,Ksh24500,Success,Cash
+C047,30-03-2026, Savings ,Kisumu,Transfer,13500,Successful,Mobile Banking
+C014,2026-04-18,Savings,Nairobi,Deposit,107000.00,Pending,Cash
+C004,2026-02-06,BUSINESS,Nairobi,deposit,54500,pending,cash
+C074,2026/03/12,Savings,Kisumu,Withdrawal,"51,000",Pending,Mobile Banking
+C014,30-May-2026,Savings,Nairobi,Withdrawal,"81,000",Successful,Cash
+C018,29/05/2026,Business,Nairobi ,Withdrawal,97500.00,Success,M-Banking
+C036,03/04/2026,savings,Thika,Withdrawal,Ksh79500,Successful,Agent
+C-048,10-May-2026,Savings,Eldoret,transfer,4000.00,Successful,Mobile Banking
+C045,02-Apr-2026,SAVINGS,Eldoret,Deposit,133500,Failed,cash
+C069,2026/06/17,current,Thika,Transfer,"58,000",Successful,Mobile Banking
+C064,2026-05-02,Current,nairobi,Withdrawal,109500,Successful,mobile banking
+C051,2026-03-23,Saving,Thika,Deposit,TBC,Successful,Mobile Banking
+C012,2026-02-27,Current,Kisumu,Deposit,"46,500",Successful,ATM
+C014,00/00/2026,Saving,NAIROBI,Withdrawal,68000,Successful,Mobile Banking
+C058,2026-03-15,savings,thika,DEP,41500,SUCCESS,Mobile Banking
+C036,2026-06-03, Savings ,Thika ,Withdrawal,26000,Successful,Cash
+,2026-02-07,Current,Nairobi,Transfer,"KES 24,500",Successful,Mobile Banking
+C005,2026-03-03,Savings,NAKURU,Deposit,"74,500",Successful,mobile banking
+C019,2026/01/17,savings,kisumu,Deposit,Ksh38500,Successful,atm
+C067,not-a-date,Savings,KISUMU,Withdrawal,"109,000",SUCCESS,Cash
+C036,2026/05/26, Savings ,Thika,Transfer,68000,Successful,Mobile Banking
+C052,2026-01-25,Current,Eldoret,Withdraw,"KES 17,000",successful,ATM
+C072,2026-02-01,CURRENT,Thika,withdrawal ,6500,Successful,Mobile Banking
+C010,2026-02-01,Current,Nakuru,Deposit,33000.00,Successful,Mobile Banking
+C069,18-Jan-2026,Current,Thika,Deposit,42000.00,Successful, Cash
+C045,26/04/2026,Savings,eldoret,deposit,57000,SUCCESS,Mobile banking
+C039,2026-04-26,Savings,Eldoret ,TRANSFER,20500,Successful,M-Banking
+C045,2026-05-14,savings,Eldoret,Deposit,32500,Successful,Mobile Banking
+C014,26-03-2026,Savings,NAIROBI,Deposit,30500,Failed,Mobile Banking
+C014,22/04/2026,SAVINGS,Nairobi,Withdrawal,67500,Successful,Mobile Banking

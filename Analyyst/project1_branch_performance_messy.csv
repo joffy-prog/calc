@@ -1,0 +1,343 @@
+Transaction_ID,Transaction_Date,Branch,Transaction_Type,Amount_KES,Payment_Method,Status,Customer_ID,Wait_Time_Min
+B0115,2026-04-19,Mombasa,Transfer,Ksh38000,atm,Successful,C1128,12
+B0130,23-Apr-2026,Eldoret,Transfer,"KES 41,500",Cash,Success,C1045,15
+B0189,2026-06-21,westlands,Deposit,2100000,ATM,Successful,C1008,
+B0262,2026-03-02,Mombasa,Withdrawal,1500,ATM,Successful,C1012,16
+B0237,2026-06-13,nairobi cbd,deposit,"KES 25,500",CASH,Failed,C1043,6
+B0316,2026-01-25,Nairobi CBD,deposit,17500.00,ATM,Successful,C1081,23
+B0046,04-Apr-2026,Eldoret ,Deposit,157500,cash,Successful,C1078,10
+B0066,04-06-2026,Nakuru,WITHDRAWAL,14500.00,Atm,Successful,C1092,13
+B0303,2026-01-30,Nakuru,transfer,96000,Mobile Banking, Successful,C1081,10
+B0123,30-Jun-2026,Thika,Withdrawl,5000,Card,Successful,C1124,26
+B0326,04-Feb-2026,Nyeri,Deposit,Ksh1250000,Card,Successful,C1051,14
+B0218,2026-06-08,Westlands,Withdrawal,17000,Debit Card,Pending,C1036,14
+B0119,,Mombasa,Transfer,47500,Card,Success,C1002,19
+B0116,not-a-date,nyeri,Withdrawal,21000,Mobile Banking,Completed,C1134,5
+B0096,17-03-2026,Nyeri,Bill Payment,"2,500",cash,Successful,C1120,20
+B0158,2026-03-03,Nyeri Town,Withdrawal,11500.00,Cash,Successful,C1064,17
+B0099,14-06-2026,Nairobi CBD,Deposit,96500,Mobile Banking,Successful,C1044,
+B0260,08/03/2026,Mombasa,Deposit,"KES 21,500",mobile banking,Successful,C1108,
+B0105,2026-01-17,WESTLANDS,Withdrawal,5000.00,Mobile  Banking,Successful,C1091,1
+B0179,20/04/2026,Nairobi  CBD,Bill Payment,2500,Cash,Successful,C1076,3
+B0085,07-May-2026,Thika,DEP,76500,ATM,Successful,,31
+B0029,17/01/2026,ELDORET,Bill Payment,"12,500",Cash,Successful,C1036,7
+B0031,2026-02-16,WESTLANDS,WITHDRAWAL,18000,Card,successful,C1074,11
+B0254,09-03-2026,Eldoret,Withdrawal,19000.00,M-Banking,SUCCESS,C1120,12
+B0155,2026-01-08,Mombasa,deposit,46000,Cash,Successful,C1026,
+B0161,2026-04-20,Mombasa,Transfer,48500, Cash ,Successful,C1080,10
+B0263,2026-04-06,nakuru,Bill Payment,"17,000",Mobile Banking,Failed,C1137,22
+B0156,2026-06-25,NYERI,Withdrawal,8000,Card,Pending,C1119,15
+B0285,2026-06-14,Thika,Transfer,122500,CASH,Completed,C1019,10
+B0004,2026-02-12,Nakuru,Deposit,20500,Mobile Banking,Completed,C1132,4
+B0081,2026-03-19,Nakuru,Deposit,"36,500",ATM,Successful,C1035,8
+B0247,2026-04-28,Nyeri,DEP,Ksh122000,ATM,Successful,C1131,4
+B0058,2026-03-31,Kisumu ,Bill Payment,5000,CARD,Successful,C1041,11
+B0315,2026-06-05,Mombasa,deposit,"KES 168,000",Cash,Successful,C1114,17
+B0074,2026-05-11,Nairobi CBD,DEP,"1,250,000",cash,Successful,C1127,16
+B0327,2026-06-29,Westlands,Deposit,Ksh135500,Mobile  Banking,Successful,C1026,10
+B0274,2026-05-17,Nairobi CBD,Trf,"13,500",ATM,Success,C1043,9
+B0102,2026-02-30,NYERI,Withdrawal,25000,Mobile Banking,Successful,C1030,11
+B0140,00/00/2026,Westlands,Deposit,"111,500",Mobile Banking,Successful,C1076,13
+B0279,2026-05-29,Mombasa,Transfer,13500,Mobile Banking,Successful,C1019,18
+B0256,19/03/2026,KISUMU,Withdrawal,"4,500",ATM,Successful,C1068,12
+B0194,31/02/2026,Nakuru,bill payment,3000,ATM,Completed,C1011,
+B0201,2026-05-24,Westlands,Deposit,41000,Card,Successful,C1085,
+B0249,26-May-2026,Nbi CBD,Bill Payment,3500,Mobile Banking,Completed,C1097,10
+B0322,2026/06/16,Eldoret,Trf,11000,Cash,Successful,C1051,7
+B0329,13/06/2026, Nairobi CBD,Transfer,"16,000",ATM,Successful,C1121,17
+B0207,2026-05-01,NYERI,Deposit,"62,000",Mobile Banking,Successful,C1071,20
+B0061,01/05/2026,Nyeri,Deposit ,112500,Mobile Banking,Success,C1109,
+B0126,18-Jun-2026,Kisumu,DEP,29500.00,cash,Successful,C1119,24
+B0100,2026-04-12,WESTLANDS,TRANSFER,15000,cash,Successful,C1109,19
+B0185,2026-06-18,Nakuru,Deposit,49500,Cash,Successful,C1058,8
+B0089,2026-06-17,Eldoret,Bill Payment,"6,000",CASH,Successful,C1028,
+B0016,2026-04-15,Nakuru,Transfer,19000.00,Card,successful,C1109,16
+B0236,2026/04/04,Mombasa,Deposit,,Mobile Banking,Completed,C1028,14
+B0172,21-04-2026,Mombasa,TRANSFER,,Mobile Banking,Successful,C1028,22
+B0308,2026-06-27,kisumu,Deposit,95500,Atm,Completed,C1095,
+B0087,16-03-2026,NAKURU,Transfer,"KES 64,500",atm,Successful,C1134,9
+B0082,2026-03-06, Nairobi CBD,Deposit,"KES 12,000",Mobile Banking,Successful,C1060,1
+B0038,2026-06-10,KISUMU,Deposit ,Ksh46000,Card,Successful,C1066,18
+B0003,2026-01-27,Westlands,Withdrawal,30000,Cash,Failed,C1126,15
+B0213,00/00/2026,Nairobi CBD,Withdrawal,"14,500",Mobile Banking,Successful,C1115,15
+B0015,11-06-2026,KISUMU,BILL PAYMENT,"6,000",ATM,Successful,C1113,5
+B0264,2026-13-05,Thika,Withdrawal,19500,Card,Successful,C1128,24
+B0205,2026-04-24,Eldoret ,Bill Pay,2000.00,CASH,Pending,C1072,11
+B0091,2026-06-25,Nairobi CBD,Deposit,"212,000",Card,Successful,C1084,1
+B0287,2026-01-04,NYERI,DEP,Ksh53000,Card,Successful,C1090,17
+B0075,2026-06-22,Nyeri,Transfer,"KES 21,500",Mobile Banking,Successful,C1109,17
+B0090,2026-01-08,NYERI,Bill Payment,"9,500",Cash,Successful,C1135,6
+B0164,2026-03-09,Nairobi CBD,Transfer,13500.00,Atm,Completed,C1064,5
+B0133,10-02-2026,Westlands,Withdrawal,Ksh13000,M-Banking,Successful,C1046,14
+B0067,03/04/2026, Nakuru,Withdrawal,abc,Cash,Success,C1127,21
+B0114,14-06-2026,MOMBASA,Withdraw,12500,Cash,Successful,C1048,15
+B0146,2026/04/18,Eldoret,TRANSFER,Ksh28500,Cash,Successful,C1137,21
+B0320,24-05-2026,Thika Town,Deposit,92000, Cash ,SUCCESS,C1031,31
+B0271,2026-01-12,Nakuru,Deposit,19000,Mobile Banking,Successful,C1075,12
+B0246,2026-01-21,Nairobi CBD,Withdrawal,10500,cash,Pending,C1131,12
+B0071,2026-13-05,Westlands,Withdrawal,"14,000",Cash,Successful,C1031,18
+B0109,2026-01-17,Westlands,Deposit,13500,Card,successful,C1099,10
+B0217,2026-05-31,Westlands,Withdrawal,"12,000",Cash,Successful,C1026,11
+B0139,,Eldoret,Transfer,91000.00, Cash ,Successful,C1121,12
+B0182,23/04/2026,kisumu,Deposit,25000,Cash,Successful,C1036,
+B0198,2026-05-27,MOMBASA,Transfer,19000,CASH,Successful,C1046,9
+B0051,2026-04-24,THIKA,Withdrawal,13500,Cash,SUCCESS,C1003,23
+B0282,04/04/2026,Mombasa,Deposit,42000.00,Card,Successful,C1001,
+B0112,2026-04-04,Eldoret,DEP,34500,Atm,Successful,C1086,
+B0019,TBC,Nyeri,DEP,"39,500",Cash,Failed,C1140,13
+B0281,2026/04/11,nyeri,Transfer,"KES 4,000",Mobile Banking,Successful,C1008,1
+B0310,19-04-2026,Mombasa ,withdrawal,8000,ATM,Successful,C1031,12
+B0021,2026-04-16,Nakuru,Bill Payment,7000.00,ATM,successful,C1130,14
+B0056,2026/05/03,Eldoret ,Trf,13500,cash,Successful,C1068,8
+B0148,2026-05-17,Mombasa,bill payment,11000,Cash,SUCCESS,C1110,10
+B0265,2026-05-17,Nairobi CBD,DEP,37000,mobile banking,Successful,C1006,2
+B0317,2026-04-17,kisumu,Withdrawal,Ksh13000,Card,Successful,C1078,23
+B0175,2026-03-12,Eldoret,Bill Pay,3500,ATM,Successful,C1113,12
+B0054,2026-03-26,Mombasa,Withdrawal,"8,500",ATM,Success,C1080,30
+B0208,25-06-2026,Eldoret,DEP,34000,ATM,Success,C1033,21
+B0023,2026-02-26,Kisumu ,Withdrawal,,Cash,Failed,C1028,24
+B0228,14-06-2026,Mombasa,Deposit ,"69,000",ATM,Success,C1044,11
+B0173,2026-05-03,Thika,DEP,44500,Debit Card,Successful,C1019,27
+B0256,19/03/2026,KISUMU,Withdrawal,7500,ATM,Successful,C1068,12
+B0053,2026-06-18,Eldoret,withdrawal,17500,Mobile Banking,Successful,C1052,17
+B0156,2026-06-25,NYERI,Withdrawal,"5,000",Card,Pending,C1119,15
+B0098,2026-06-23,Nairobi CBD,Withdrawal,5500,Mobile banking,Successful,C1008,10
+B0223,2026-06-20,Nairobi CBD,Withdrawal,2000,CASH,Successful,,11
+B0245,12-02-2026,Nairobi CBD,Withdrawal,"KES 8,500",Mobile Banking,FAILED,C1031,12
+B0017,2026-01-09,Thika,Withdrawal,"7,000",Card,Successful,C1050,20
+B0203,15-04-2026,NYERI,Deposit,"KES 2,100,000", Cash ,Successful,C1075,10
+B0195,04-04-2026,Mombasa,Bill Payment,19500,Mobile Banking,Successful,C1092,20
+B0284,,Kisumu,Transfer,66500,M-Banking,Pending,C1085,17
+B0095,2026-05-25,Nairobi  CBD,Deposit,52500,CASH,Successful,C1126,21
+B0239,2026-04-25,Westlands,Deposit,118500,Mobile Banking,SUCCESS,C1083,17
+B0174,02-05-2026,Nyeri,Bill Payment,Ksh12000, Cash ,Completed,C1007,18
+B0103,2026-05-23,eldoret,Withdraw,8500, Cash ,Successful,C1111,13
+B0330,05-May-2026,Nairobi CBD,Deposit,40000,Cash,Successful,C1077,14
+B0092,24-04-2026,MOMBASA,Transfer,21500,ATM, Successful,C1040,12
+B0214,14-Jan-2026, Nakuru,transfer,"45,500",Card,Successful,C1020,17
+B0288,05/05/2026,Eldoret,Deposit,"KES 23,500",Mobile Banking,Failed,C1044,
+B0286,2026/06/27, Nairobi CBD,Withdrawal,"21,000",ATM,SUCCESS,C1074,11
+B0142,2026-03-18,Westlands,Deposit,38500,Mobile  Banking,successful,C1078,12
+B0255,2026-03-02,Nairobi CBD,Withdrawal,37000,Mobile Banking,Successful,C1073,15
+B0151,2026-03-07,Mombasa,Transfer,Ksh6000,ATM,Completed,C1026,14
+B0302,2026-05-03,Westlands,transfer,5500,Mobile Banking,Successful,C1060,20
+B0025,15/05/2026,Nairobi CBD,Withdrawal,13000,ATM,Completed,C1120,13
+B0149,2026-03-31,mombasa,BILL PAYMENT,-5000,Mobile Banking,Successful,C1097,12
+B0178,2026-01-25,nakuru,Deposit,15000,M-Banking,Successful,C1111,9
+B0283,26-01-2026,Nairobi CBD,Transfer,Ksh61000,atm,Failed,C1008,11
+B0268,TBC,Westlands,BILL PAYMENT,4500,MOBILE BANKING,Successful,C1040,
+B0063,01-Feb-2026,Nairobi CBD,Deposit,"KES 85,000",Card,Successful,C1001,18
+B0127,2026-03-18,Nairobi CBD,Deposit,"KES 68,000", Cash ,Successful,C1046,21
+B0278,2026-01-23,Kisumu,Deposit,-5000,ATM ,Successful,C1039,28
+B0079,09-Mar-2026,Nairobi CBD,Deposit,"140,000",Mobile Banking,Completed,C1049,23
+B0160,2026-06-23,Westlands,Transfer,12500,ATM,Successful,C1020,9
+B0298,2026-02-14,Nairobi CBD,Withdrawal,"86,500",Mobile Banking,Successful,C1139,21
+B0296,2026-05-03,kisumu,Withdrawal,abc,CARD,Successful,C1108,18
+B0062,2026-05-29,Mombasa,Transfer,16000.00,Card,Successful,C1133,16
+B0241,31/05/2026,Mombasa,Bill Payment,10500,Cash,Successful,C1122,8
+B0232,04/06/2026,Nairobi CBD,Deposit,51500.00,Mobile Banking,Successful,C1116,20
+B0209,2026-01-13,Westlands,deposit,"KES 44,000",Card,successful,C1104,18
+B0070,26-Mar-2026,Westlands,TRANSFER,37500,Mobile Banking,Success,C1098,11
+B0037,2026-05-24,Nairobi CBD,Transfer,-2500,mobile banking,Success,C1028,14
+B0041,23-Apr-2026,Westlands,Withdrawal,"10,000",Mobile Banking,Successful,C1081,18
+B0304,2026-06-07,mombasa,Deposit,17000.00,Mobile  Banking,Successful,C1093,
+B0012,31/02/2026,Kisumu,Transfer,2000,Mobile  Banking,Success,C1076,24
+B0229,,kisumu,bill payment,18500,Card,Failed,C1035,19
+B0128,,Nairobi CBD,Deposit ,23000,ATM,Successful,C1044,24
+B0047,13/03/2026,Nairobi CBD,withdrawal,5000,ATM,Successful,C1057,12
+B0171,2026-01-06,NAIROBI CBD,Deposit,28000,cash,Success,C1139,
+B0257,30/04/2026,Nakuru,Deposit,"KES 13,000",Mobile Banking,Successful,C1043,6
+B0129,2026-01-25,Mombasa,Deposit,"KES 74,000",Cash,Successful,C1133,16
+B0309,2026-04-22,Thika,Withdrawal,"8,000",ATM,FAILED,C1125,27
+B0008,16-Jun-2026,Westlands,Withdrawal,15000,Mobile Banking,Successful,C1058,15
+B0297,13/05/2026,Eldoret,Deposit,43000,CASH,Successful,C1093,17
+B0177,31-Jan-2026,Nakuru,TRANSFER,60500,Atm,Successful,C1113,13
+B0269,2026-01-15,Westlands,Deposit,35500,Mobile Banking,Successful,C1099,4
+B0250,2026-06-18,Westlands,Trf,19500,Mobile Banking,Success,,22
+B0009,17/06/2026,Eldoret,transfer,37000,Mobile Banking,Pending,C1110,6
+B0243,20/03/2026,Nairobi CBD,Withdrawal,"11,500",Card,Completed,C1140,26
+B0028,15-06-2026,Nbi CBD,WITHDRAWAL,1000.00,Card,Completed,C1124,17
+B0301,13-04-2026, Nakuru,Transfer,10000,MOBILE BANKING,Pending ,C1003,14
+B0059,2026-02-13,Nyeri,Deposit ,"29,000",Cash,Successful,C1011,
+B0244,2026-02-04,nairobi cbd,Deposit,"95,000",ATM,Failed,C1007,14
+B0306,05/06/2026,mombasa,Withdrawal,Ksh21500,Card,Successful,C1100,1
+B0206,08/06/2026,Nairobi CBD,Deposit,147000,Debit Card,Completed,C1082,16
+B0154,2026-05-27,Mombasa ,Withdrawal,12500,Mobile Banking,Success,C1125,20
+B0049,01-Feb-2026,Thika,Transfer,38500,Cash,N/A,C1068,34
+B0180,2026-13-05,Nairobi CBD,Deposit ,31000.00,atm,Unknown,C1003,
+B0032,2026-04-04,Mombasa,Withdrawal,13500,atm, Successful,C1071,15
+B0002,2026-05-25,Eldoret,WITHDRAWAL,"13,500",Cash,Successful,C1113,13
+B0259,10-06-2026,Westlands,Deposit,Ksh21000,Card,Failed,C1063,16
+B0014,2026-05-15,Mombasa,DEP,30000,ATM,Successful,C1112,30
+B0010,2026-02-04,Mombasa,Withdrawal,"43,000",Mobile Banking,Successful,C1121,12
+B0147,2026-04-26,Thika Town,Bill Payment,9000,Mobile Banking,Successful,C1130,15
+B0318,2026-01-31,Mombasa,Withdrawal,Ksh1000,Mobile Banking,Completed,C1046,23
+B0096,17-03-2026,Nyeri,Bill Payment,"2,500",cash,Successful,C1120,20
+B0035,2026-06-07,Mombasa,Transfer,,cash,Successful,C1055,14
+B0097,05-06-2026,Nakuru,Withdrawal,Ksh23500,Mobile Banking,Failed,C1002,10
+B0221,2026-01-29,Westlands,Transfer,56000,Card,Successful,C1016,18
+B0224,2026-04-11,Nyeri,Transfer,21500.00,Cash,Successful,C1081,3
+B0222,04/05/2026,thika,bill payment,N/A,ATM,Failed,,15
+B0272,22-04-2026,westlands,transfer,"14,500",MOBILE BANKING,Successful,C1090,
+B0238,2026-06-23,nairobi cbd,Withdrawal,"11,500",Mobile  Banking,Successful,C1086,11
+B0169,23/01/2026,Mombasa,deposit,"173,000", Cash ,successful,C1014,17
+B0046,04-Apr-2026,Eldoret ,Deposit,157500,cash,Successful,C1078,10
+B0162,2026-04-17,Westlands ,Transfer,29500,Mobile Banking,Failed,C1065,20
+B0118,2026/04/26,Nairobi CBD,Withdrawal,"13,500",cash,Pending,C1044,16
+B0033,2026-02-03,Thika Town,TRANSFER,11500,Mobile  Banking,Successful,,20
+B0078,04-02-2026,WESTLANDS,Deposit,53500,Mobile Banking,Successful,C1084,15
+B0270,2026-02-14,Westlands,Deposit,49000,Mobile Banking,Successful,,9
+B0134,11/06/2026,Westlands ,Withdrawal,3000.00,Card,Successful,C1118,20
+B0145,31/02/2026,Nakuru,Deposit,N/A,ATM,PENDING,C1079,12
+B0157,2026-03-02,Mombasa,Bill Payment,2000.00,ATM,Successful,C1026,14
+B0064,18/03/2026,Thika,deposit,46000,Cash,Successful,C1033,33
+B0083,2026-05-11,Nyeri,Bill Pay,6500,Cash,Successful,C1123,11
+B0060,2026/02/10,ELDORET,TRANSFER,Ksh56500,Cash,successful,C1035,16
+B0266,2026-06-06,Nairobi  CBD,Trf,"KES 11,500",Card,successful,C1005,11
+B0144,2026/05/27,Nairobi CBD,DEP,"32,500",Cash,Successful,C1111,7
+B0042,2026-03-22,NAKURU,Withdrawal,23500,Mobile Banking,successful,C1129,5
+B0187,07-May-2026,THIKA,Bill Payment,"5,500",Cash,Pending,C1107,34
+B0211,2026-01-16,nakuru,Transfer,30500,Cash,Failed,C1028,9
+B0200,2026/02/18,MOMBASA,Withdrawal,Ksh11000,Mobile Banking,Successful,C1126,18
+B0165,2026-04-23,Nairobi CBD,Deposit,32000,ATM,Success,C1032,11
+B0110,2026-06-20,Eldoret,Trf,7500,Cash,Failed,C1082,26
+B0242,2026-02-28,Nairobi CBD,Transfer,4000,CASH,SUCCESS,C1094,6
+B0141,2026-03-28,ELDORET,TRANSFER,15500.00,ATM,Successful,C1026,3
+B0122,31-Jan-2026,Thika,Withdrawal,14000,Mobile Banking,Successful,C1120,18
+B0319,2026-05-17,NYERI,Deposit,69500,Cash,Successful,C1124,14
+B0052,2026/01/08,Nakuru,Deposit,37500,Mobile Banking,Successful,C1103,5
+B0057,,nairobi cbd,Transfer,8500,M-Banking,Successful,C1079,20
+B0275,25-Apr-2026,mombasa,Deposit,Ksh52000,Cash,Successful,C1070,11
+B0159,2026-02-28,mombasa,Withdrawal,8000,Cash,successful,C1079,14
+B0086,2026-06-28,Westlands,Withdrawal,"KES 6,500",CASH,Successful,C1131,11
+B0121,2026/01/23,WESTLANDS,Bill Payment,8000,Card,Successful,C1030,20
+B0325,TBC,Westlands ,Transfer,23500,atm,Success,C1080,18
+B0328,2026-06-26,Nakuru,Transfer,139000,ATM,N/A,C1075,19
+B0295,2026-03-26,Kisumu,Withdrawal,"12,500",Mobile Banking,Successful,C1047,13
+B0290,2026-04-17,NYERI,Trf,-12000,ATM,Success,C1016,22
+B0307,2026-06-29,Mombasa,DEP,"125,500",card,Success,C1069,12
+B0088,2026-05-12,Nakuru,Withdrawl,"36,500",cash,Successful,C1045,
+B0314,2026-04-03,WESTLANDS,Deposit,"KES 70,500",Mobile Banking,Successful,C1052,20
+B0166,2026-03-15,Nakuru,Withdrawal,,ATM,Successful,C1096,12
+B0003,2026-01-27,Westlands,Withdrawal,30000,Cash,Failed,C1126,15
+B0226,2026-06-27,Eldoret,Withdrawal,6500,cash,SUCCESS,C1066,
+B0221,2026-01-29,Westlands,Transfer,53000.00,Card,Successful,C1016,18
+B0106,2026-06-18,Mombasa,deposit,Ksh66500,CASH,successful,C1097,21
+B0077,27/04/2026,Nairobi CBD,Withdrawal,,Mobile  Banking,Successful,C1124,16
+B0183,2026-02-04, Nairobi CBD,DEP,"KES 62,000",ATM,Successful,C1121,14
+B0050,2026-04-03,Nyeri,Deposit,21500,M-Banking,Successful,C1132,6
+B0080,2026/01/11,Kisumu,Deposit,11500,Card, Successful,C1053,14
+B0006,,Nairobi CBD,Transfer,"KES 20,500",Cash,Success,C1128,10
+B0018,2026-03-01,Eldoret,Withdrawal,"25,000",Cash,Successful,C1140,19
+B0231,2026-05-01,Kisumu,Bill Payment,Ksh4500,Mobile banking,successful,C1094,12
+B0094,2026-06-05,westlands,Deposit,13000,ATM,Successful,C1092,17
+B0117,19/06/2026,WESTLANDS,TRANSFER,N/A,Cash,successful,C1134,19
+B0277,2026-04-06,Nairobi CBD,Deposit,29500.00,ATM,Successful,C1127,18
+B0107,22-Jun-2026, Nakuru,Withdrawal,"KES 30,000",ATM ,Successful,C1021,2
+B0188,2026-03-31,Nairobi CBD,Deposit,65000.00,Mobile Banking,successful,C1018,
+B0163,28-May-2026,Kisumu,Deposit,"155,000",CASH,Successful,C1114,23
+B0233,2026-01-30,nairobi cbd,DEP,"KES 49,500",Mobile Banking,successful,C1060,12
+B0135,2026-04-06,Kisumu,DEP,Ksh19500,ATM ,Successful,C1123,11
+B0289,2026-05-28,Mombasa,WITHDRAWAL,31500,Mobile Banking,Successful,C1043,16
+B0227,2026-02-15,Kisumu,Deposit,44500,Mobile Banking,Success,C1042,23
+B0215,2026-02-03,Thika Town,Deposit,"192,500",Cash,Failed,,25
+B0191,2026-04-20,Thika,Transfer,Ksh60000,Cash,Successful,C1127,15
+B0065,2026-01-27,nairobi cbd,Withdrawal,--,Mobile banking,Success,C1078,13
+B0027,2026-01-13,Nakuru,Transfer,3500,Cash,Successful,C1045,17
+B0030,2026-03-14,Nairobi CBD,Transfer,34500,Mobile  Banking,Successful,C1099,18
+B0170,2026-02-10,Nairobi CBD,Withdrawal,18000,Debit Card,Successful,C1066,9
+B0274,2026-05-17,Nairobi CBD,Trf,"13,500",ATM,Success,C1043,9
+B0181,2026-02-08,Mombasa,Transfer,7000,cash,successful,C1078,9
+B0101,2026-03-07,Eldoret,Withdraw,27000,card,Successful,C1113,12
+B0198,2026-05-27,MOMBASA,Transfer,19000,CASH,Successful,C1046,9
+B0240,12-06-2026,Nairobi CBD,Deposit,49500,Cash,SUCCESS,C1014,12
+B0235,17/05/2026,eldoret,Deposit,66500,Mobile Banking,Successful,C1120,12
+B0210,01-May-2026,Eldoret,Transfer,"10,000",Cash,Successful,C1011,14
+B0136,10/04/2026,Nairobi CBD,DEP,31000,Cash,Successful,C1006,18
+B0299,08-05-2026,NAKURU,Trf,,Cash,Completed,C1021,14
+B0323,2026-06-09,Nairobi CBD,Deposit,10000,ATM,Successful,C1125,22
+B0294,2026-06-17,Nairobi CBD,Withdrawal,"6,500",Cash,Completed,C1094,1
+B0199,2026-03-14,Westlands,Withdrawl,13500,Mobile Banking,Successful,C1102,19
+B0167,15/05/2026,Thika,Bill Payment,6500,Mobile Banking,Successful,C1092,13
+B0267,2026-06-20,Nyeri Town,Transfer,"7,000",Cash,Successful,C1067,3
+B0137,00/00/2026,Mombasa,Deposit,9999999,Mobile Banking,Successful,C1032,5
+B0132,2026-06-03,Nakuru,Withdrawal,9000,Mobile banking,Successful,C1065,13
+B0040,2026-01-22, Nairobi CBD,Deposit,34500.00,Mobile banking,Successful,C1090,16
+B0216,2026-01-10,Kisumu,Bill Payment,"12,000",Cash,Successful,C1002,16
+B0044,2026-03-24,Thika,Deposit,21500,Debit Card,Successful,C1032,38
+B0055,01/02/2026, Nairobi CBD,Transfer,8500,Card, Successful,,20
+B0326,04-Feb-2026,Nyeri,Deposit,Ksh1250000,Card,Successful,C1051,14
+B0311,2026-06-21,MOMBASA,Withdrawal,Ksh33000,Cash,Completed,C1106,12
+B0036,05-May-2026,KISUMU,withdrawal,9000,CASH, Successful,C1112,14
+B0125,24-06-2026,Mombasa ,deposit,"30,000",ATM ,Successful,C1133,20
+B0143,09-Mar-2026,nyeri,Withdrawal,2000.00,Cash,Successful,C1063,8
+B0111,2026-01-18,Nairobi CBD,Deposit,N/A,CARD,FAILED,C1012,8
+B0300,09-Jan-2026,nyeri,DEP,28000,ATM,Successful,C1050,15
+B0108,17/06/2026,Mombasa ,WITHDRAWAL,11000,MOBILE BANKING,Successful,C1071,6
+B0013,2026-02-20,Thika,deposit,41500,Card,Successful,C1126,13
+B0273,2026-06-19,thika,deposit,33000.00, Cash ,Failed,C1044,22
+B0048,2026-01-23,Eldoret,Deposit,46000,M-Banking,Successful,C1102,16
+B0204,2026-02-25,Nakuru,Transfer,19000,ATM,Success,C1018,9
+B0293,05/06/2026,Mombasa,WITHDRAWAL,25000,CASH,Successful,C1131,11
+B0120,2026-05-06,WESTLANDS,deposit,17000,Mobile Banking,successful,C1022,20
+B0022,05-Feb-2026,westlands,Withdrawal,30500,Mobile Banking,Successful,C1079,7
+B0084,02/06/2026,Westlands,Bill Pay,"8,500",Mobile  Banking,successful,,12
+B0131,00/00/2026,Kisumu,deposit,124500,Cash,Successful,C1108,13
+B0230,2026-05-01,Eldoret ,Deposit,10000,ATM,Successful,C1042,11
+B0195,04-04-2026,Mombasa,Bill Payment,19500,Mobile Banking,Successful,C1092,20
+B0124,2026-05-09,NAIROBI CBD,Deposit,95500,Cash,Successful,C1012,5
+B0034,2026-06-06,KISUMU,Transfer,37000,Card,Successful,C1041,10
+B0324,2026/05/09,Mombasa,Deposit,31500,cash,Completed,C1004,11
+B0005,2026-01-18,Nakuru,Trf,35500,Cash,Successful,C1080,12
+B0020,2026-05-05,NYERI,TRANSFER,24500,Cash,SUCCESS,C1126,11
+B0220,2026-06-20,Mombasa,Bill Payment,3500,mobile banking,Successful,C1044,15
+B0126,18-Jun-2026,Kisumu,DEP,29500.00,cash,Successful,C1119,24
+B0150,2026-06-04,Mombasa,Transfer,"32,500",CASH,Successful,C1101,16
+B0225,2026-06-27,Nbi CBD,Withdrawal,"6,500",ATM,successful,C1107,3
+B0248,12-Jun-2026,mombasa,Trf,53500,mobile banking,successful,C1034,11
+B0305,2026-06-04,Nyeri,Trf,"35,500",ATM, Successful,C1090,17
+B0152,2026-03-12, Nairobi CBD,Withdrawal,22500,Mobile Banking,Successful,C1026,10
+B0292,19-03-2026,nakuru,Deposit,"KES 22,000",mobile banking,Completed,C1025,15
+B0234,,Westlands,Transfer,45000,Mobile  Banking, Successful,C1112,12
+B0011,09/06/2026,Eldoret,Bill Payment,9000,ATM,successful,C1079,18
+B0280,2026-06-10,Nbi CBD,Withdrawal,"KES 18,000",Atm,Successful,C1111,3
+B0072,2026-03-05,Westlands ,Transfer,Ksh13500,Mobile Banking,Successful,C1085,8
+B0253,28/06/2026,Nakuru,Deposit,31500,Mobile Banking,Successful,C1066,27
+B0093,2026-06-22,ELDORET,DEP,"203,500",ATM,Successful,C1009,14
+B0193,12-05-2026,Kisumu,Deposit,90500,Mobile Banking,Successful,C1021,19
+B0258,2026-04-01,mombasa,Transfer,Ksh47500,Mobile Banking,Successful,C1103,15
+B0124,2026-05-09,NAIROBI CBD,Deposit,98500,Cash,Successful,C1012,5
+B0196,08-Feb-2026,Nyeri Town,Deposit,24500,ATM,successful,C1055,9
+B0138,2026/03/03,Nairobi  CBD,Transfer,156000,Mobile Banking,Success,C1113,22
+B0261,11/01/2026,mombasa,Transfer,27500,Atm,Successful,C1098,19
+B0039,2026-06-25,Nairobi CBD,withdrawal,,cash,Successful,C1015,15
+B0202,06-May-2026,Kisumu,Transfer,38000,Cash, Successful,C1058,22
+B0321,17/04/2026,Nairobi CBD,Withdrawal,20000,mobile banking,Successful,C1124,19
+B0291,2026-02-03,Westlands ,Withdrawal,,Mobile Banking,Completed,C1125,16
+B0190,2026/04/11,NYERI,Deposit,139500,CASH,SUCCESS,C1134,10
+B0252,2026-02-15,Westlands,Deposit,24500,Mobile Banking,successful,,22
+B0113,2026-04-11,Eldoret ,Deposit ,40500,ATM , Successful,C1063,6
+B0184,12/02/2026,Mombasa,Deposit,92000,atm,Completed,C1035,14
+B0153,2026-06-04,Mombasa,Withdrawal,,MOBILE BANKING, Successful,C1039,14
+B0313,17-05-2026,Mombasa,WITHDRAWAL,29000,Cash,Pending,C1048,26
+B0192,2026-03-21,Nyeri,Withdrawal,"KES 16,500",ATM ,Successful,C1052,20
+B0045,01/04/2026,westlands,withdrawal,"12,500",Mobile Banking,Successful,C1015,17
+B0276,2026-03-01,Eldoret,Withdrawal,2000.00,Mobile  Banking,Successful,C1096,12
+B0007,2026-06-28,Thika Town,Withdrawal,2500.00,Mobile Banking,Successful,C1135,29
+B0251,10/06/2026,Eldoret,Withdrawal,6500,M-Banking,Successful,C1084,
+B0312,25/03/2026,Mombasa,Transfer,46500,Cash,Success,C1106,18
+B0076,24/06/2026,Mombasa,Withdrawal,18500.00, Cash ,Successful,C1065,10
+B0001,28-Apr-2026,Nbi CBD,Withdrawal,8000,Card,Successful,C1108,5
+B0069,2026-05-16,WESTLANDS,Bill Payment,-2500,Mobile Banking,Successful,C1119,7
+B0168,2026-05-26,Nairobi CBD,withdrawal,14000,Cash,Successful,C1093,25
+B0219,26-May-2026,MOMBASA,Deposit,17500,Cash,Successful,C1116,15
+B0043,2026-03-31,NAKURU,Bill Pay,17000.00,Mobile Banking,Pending,C1112,21
+B0073,2026-01-10,Nyeri,Withdrawal,"12,000",ATM,Completed,C1103,12
+B0024,21-Jun-2026,Mombasa,Deposit,20000,Atm,Successful,C1007,15
+B0186,2026-06-30,eldoret,Withdrawal,6500,Cash,Successful,C1101,13
+B0104,01/06/2026,Nairobi CBD,Bill Payment,8500,Mobile banking,Successful,C1069,1
+B0212,2026-05-20,Mombasa,Deposit,17000,Cash, Successful,C1057,4
+B0068,06/05/2026,Eldoret,Deposit,"44,500",Cash,Completed,C1085,20
+B0026,2026-02-17,Kisumu,Transfer,15000,Cash,Successful,C1118,8
+B0197,24-Jan-2026,mombasa,Transfer,32500,Card,Successful,C1045,13
+B0176,2026-03-09,Nairobi CBD,Deposit,237500,Mobile Banking,Completed,C1043,14
